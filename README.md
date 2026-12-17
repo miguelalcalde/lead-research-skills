@@ -1,6 +1,6 @@
 # Lead research skill
 
-A standalone, storage-agnostic skill for manual prospecting and identifying a public professional from partial clues. The host harness selects company facts or person-identification lookups and handles reading and writing records. This is **not** a lead-research agent or a Notion integration.
+A standalone, storage-agnostic skill for manual prospecting and identifying a public professional from partial clues. The host harness selects company facts or person-identification lookups and handles reading and writing records. This is **not** a lead-research agent or a CRM/database integration.
 
 ## Features
 
